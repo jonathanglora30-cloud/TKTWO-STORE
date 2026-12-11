@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TKTWO STORE – Juegos gratis para Windows</title>
+<style>
+:root{--bg:#000;--s:#0c0c0c;--l:#1f1f1f;--t:#fff;--m:#8a8a8a}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+body{background:var(--bg);color:var(--t);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.w{max-width:1040px;margin:0 auto;padding:0 28px}
+nav{padding:26px 0;border-bottom:1px solid var(--l)}nav .w{display:flex;justify-content:space-between;align-items:center}
+nav b{font-size:1.05rem;letter-spacing:.02em}nav a{color:var(--m);text-decoration:none;font-size:.95rem}
+section{padding:110px 0;border-bottom:1px solid var(--l)}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:700;letter-spacing:-.045em;line-height:1.04}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;letter-spacing:-.035em;margin-bottom:12px}
+.lead{color:var(--m);font-size:1.15rem;max-width:560px}
+.hero{padding:150px 0 130px}.hero .lead{margin:26px 0 42px}
+.btn{display:inline-block;padding:15px 32px;border-radius:10px;border:1px solid var(--t);background:var(--t);color:#000;font:600 1rem "Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
+.hr{display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+.cnt b{display:block;font-size:clamp(2.4rem,6vw,3.4rem);font-weight:700;letter-spacing:-.04em;line-height:1}.cnt span{color:var(--m);font-size:.95rem}
+.btn.o{background:none;color:var(--t);border-color:#333}
+.grid{display:grid;gap:1px;margin-top:56px;background:var(--l);border:1px solid var(--l);border-radius:14px;overflow:hidden}
+.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.cell{background:var(--s);padding:34px 28px}
+.cell b{display:block;font-size:2.4rem;font-weight:700;letter-spacing:-.04em}.cell h3{font-size:1.05rem;margin:8px 0 6px}.cell p,.cell small{color:var(--m);font-size:.93rem}
+.cell strong{display:block;font-size:1.05rem;margin-bottom:4px}.cell em{font-style:normal;font-size:.72rem;border:1px solid #333;color:var(--m);padding:2px 9px;border-radius:99px;display:inline-block;margin-bottom:34px}
+.shots{position:relative;max-width:840px;margin:70px auto 0;padding-top:90px}
+.win{border-radius:12px;overflow:hidden;background:var(--s);border:1px solid #2a2a2a;box-shadow:0 -10px 40px #000}
+.win header{height:30px;display:flex;align-items:center;gap:7px;padding:0 12px;background:#111;font-size:.75rem;color:var(--m)}
+.win header i{width:9px;height:9px;border-radius:50%;background:#333}
+.win img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.shots .win{position:absolute;left:0;right:0}
+.shots .s1{top:0;transform:scale(.88);filter:brightness(.45)}.shots .s2{top:45px;transform:scale(.94);filter:brightness(.7)}.shots .s3{position:relative}
+.req{margin-top:44px;border-top:1px solid var(--l)}.req div{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--l)}.req span{color:var(--m)}
+.dl{text-align:center;border:0;padding:130px 0}.dl .lead{margin:0 auto}
+.dl h2{font-size:clamp(2.6rem,7vw,4.6rem)}.dl .btn{margin-top:38px;font-size:1.2rem;padding:20px 54px}
+#st{color:var(--m);margin-top:18px;min-height:1.5em;font-size:.95rem}.btn.load{opacity:.5;pointer-events:none}
+footer{text-align:center;color:#555;padding:34px;font-size:.85rem;border-top:1px solid var(--l)}
+@media(max-width:800px){.g3,.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr}section{padding:70px 0}.hero{padding:90px 0}.shots{padding-top:64px}.shots .s2{top:32px}}
+</style></head>
+<body>
+<nav><div class="w"><b>TKTWO STORE</b><a href="#descargar">Descargar</a></div></nav>
+
+<section class="hero"><div class="w">
+<h1>Juegos gratis.<br>Una sola app.</h1>
+<p class="lead" style="color:var(--t);font-weight:600;letter-spacing:.02em">ESTA PAGINA ES FALSA Y TODO ESTA SIMULADO</p>
+<div class="hr"><div class="cnt"><b id="cnt">—</b><span>descargas</span></div><a class="btn o" href="#capturas">Ver capturas</a></div>
+</div></section>
+
+<section><div class="w">
+<h2>Simple por diseño</h2><p class="lead">Encuentra un juego, instálalo y juega.</p>
+<div class="grid g3">
+<div class="cell"><b>+1,200</b><h3>Juegos gratis</h3><p>Catálogo que crece cada semana.</p></div>
+<div class="cell"><b>0 $</b><h3>Sin costo ni anuncios</h3><p>Sin pagos ocultos ni suscripciones.</p></div>
+<div class="cell"><b>x64</b><h3>Rápida y ligera</h3><p>Se instala en segundos.</p></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>Juegos disponibles</h2><p class="lead">Una muestra de lo que encontrarás dentro.</p>
+<div class="grid g4" id="games"></div>
+</div></section>
+
+<section id="capturas"><div class="w">
+<h2>Así se ve</h2><p class="lead">Tres pantallas de la app en Windows.</p>
+<div class="shots" id="shots"></div>
+</div></section>
+
+<section><div class="w">
+<h2>Requisitos</h2>
+<div class="req">
+<div><span>Sistema</span>Windows 10 / 11</div><div><span>Arquitectura</span>x64 (64 bits)</div>
+<div><span>RAM</span>4 GB o más</div><div><span>Espacio</span>300 MB</div>
+</div></div></section>
+
+<section class="dl" id="descargar"><div class="w">
+<h2>x64 bits app</h2><p class="lead">TKTWO STORE 1.0 para Windows 10 y 11.</p>
+<button class="btn" id="b">Descargar</button><div id="st"></div>
+</div></section>
+
+<footer>© TKTWO STORE · Información de ejemplo</footer>
+
+<script>
+/* ===== CONFIGURACIÓN (edita aquí) ===== */
+const MEDIAFIRE="https://www.mediafire.com/file/XXXXXXXX/TKTWO_STORE_x64.zip/file"; // tu link
+const U="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1IlpIFTFKyp-vweRvFY2IUxPo1pFdkKI1LIOHGHe0gqUpOCBW99l-HTw&s=10";
+const SHOTS=[U,U,U]; // tus 3 capturas
+const NAMES=["Biblioteca","Descubre","Instalador"];
+const BIN_ID="6b1c61299ae09061bba882d4";          // ID del bin en jsonbin.io
+const ACCESS_KEY="$2a$10$/vcso.Oyj4NLVMAU9AHHPO2rYDdbE1.ivJ26Qjgcv2zb3uS5Qvhpu";  // Access Key (NO la Master Key)
+/* ====================================== */
+const games=["Rocket Rush","Dungeon Pals","Neon Drift","Farm Galaxy","Pixel Kings","Ghost Hunt","Sky Pirates","Cube Wars"];
+document.getElementById("games").innerHTML=games.map((g,i)=>`<div class="cell"><em>Gratis</em><strong>${g}</strong><small>${(4.1+i%9/10).toFixed(1)} ★ · ${12+i*7}k jugadores</small></div>`).join("");
+document.getElementById("shots").innerHTML=SHOTS.map((s,i)=>`<div class="win s${i+1}"><header><i></i><i></i><i></i><span>TKTWO STORE — ${NAMES[i]}</span></header><img src="${s}" alt="" draggable="false"></div>`).join("");
+
+/* ===== contador de descargas (jsonbin.io) ===== */
+const API="https://api.jsonbin.io/v3/b/"+BIN_ID,H={"Content-Type":"application/json","X-Access-Key":ACCESS_KEY},cnt=document.getElementById("cnt");
+const show=n=>cnt.textContent=Number(n).toLocaleString("en");
+async function getCount(){const r=await fetch(API+"/latest",{headers:{...H,"X-Bin-Meta":"false"}});if(!r.ok)throw 0;const j=await r.json();return Number(j.downloads)||0}
+const TTL=120000,K="dl_cache"; // se vuelve a consultar como máximo cada 2 min por navegador
+const save=n=>{try{localStorage.setItem(K,JSON.stringify({n,t:Date.now()}))}catch(e){}};
+const cached=()=>{try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}};
+async function loadCount(){const c=cached();if(c){show(c.n);if(Date.now()-c.t<TTL)return}
+try{const n=await getCount();show(n);save(n)}catch(e){}}
+async function addDownload(){try{const n=(await getCount())+1;const r=await fetch(API,{method:"PUT",headers:H,body:JSON.stringify({downloads:n})});if(r.ok){show(n);save(n)}}catch(e){}}
+loadCount();
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)loadCount()});
+
+const b=document.getElementById("b"),st=document.getElementById("st");
+b.onclick=async()=>{addDownload();b.classList.add("load");st.textContent="Preparando descarga…";let link=null;
+const px=[u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u),u=>"https://corsproxy.io/?"+encodeURIComponent(u)];
+for(const f of px){try{const t=await(await fetch(f(MEDIAFIRE))).text();
+let m=t.match(/href="(https?:\/\/download[^"]*mediafire\.com[^"]+)"/);if(m)link=m[1].replace(/&amp;/g,"&");
+else{m=t.match(/data-scrambled-url="([^"]+)"/);if(m)link=atob(m[1])}if(link)break}catch(e){}}
+if(link){const a=document.createElement("a");a.href=link;a.download="";document.body.appendChild(a);a.click();a.remove();st.textContent="¡Descarga iniciada!"}
+else{st.textContent="Abriendo descarga alternativa…";window.open(MEDIAFIRE,"_blank")}
+setTimeout(()=>b.classList.remove("load"),3000)};
+
+/* ===== protección ===== */
+const stop=e=>e.preventDefault();["contextmenu","selectstart","dragstart","copy","cut"].forEach(t=>document.addEventListener(t,stop));
+document.addEventListener("keydown",e=>{const k=e.key.toLowerCase();if(e.key==="F12"||(e.ctrlKey&&["u","s","p","a","c"].includes(k))||(e.ctrlKey&&e.shiftKey&&["i","j","c","k"].includes(k)))e.preventDefault()});
+</script>
+</body></html>
